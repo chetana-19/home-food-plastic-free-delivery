@@ -1,5 +1,5 @@
 # HomeFood 🍔
-Home Food – Plastic-Free Delivery is a web app that promotes eco-friendly food delivery by connecting users with restaurants using plastic-free packaging. It encourages sustainable living through convenient and responsible food ordering. This is a Dynamic Food Delivery Website using Django & JavaScript 🥯
+This is a Dynamic Food Delivery Website using Django & JavaScript 🥯
 
 ## Features
 - User and guest checkout capabilities.
